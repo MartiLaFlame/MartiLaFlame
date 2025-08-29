@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I’m Martin 👋
 
-<!--
-**MartiLaFlame/MartiLaFlame** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m an aspiring **Junior Python Developer** who loves solving problems and learning by building.  
+I’ve been teaching myself programming and focusing on Python projects to sharpen my skills.  
 
-Here are some ideas to get you started:
+Right now I’m:  
+- 💻 Practicing Python through small projects  
+- 📖 Exploring backend development and databases  
+- 🚀 Growing my GitHub portfolio step by step  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My goal is to start my career as a developer, keep learning every day, and contribute to meaningful projects.  
+
+---
+⭐️ Thanks for visiting my profile — feel free to check out my repos and follow my journey!
